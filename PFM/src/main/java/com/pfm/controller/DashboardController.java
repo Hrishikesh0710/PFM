@@ -12,4 +12,10 @@ public class DashboardController {
 		return "dashboard";
 	}
 	
+	@GetMapping("/category")
+	public String CategoryPage() {
+		return "category";
+	}
+	
+	
 }
